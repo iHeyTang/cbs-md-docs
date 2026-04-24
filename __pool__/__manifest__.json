@@ -1,0 +1,1189 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "path": "CBS8-错误码-20230718.xlsx.sheets/sheet001-错误码.csv",
+      "sha256": "dbdf02d7ff9a7d211b59030b068f898599b4d44ec799110a669851b1d06780b2",
+      "size": 193880,
+      "original_paths": [
+        "__assets__/CBS8-错误码-20230718.xlsx.sheets/sheet001-错误码.csv"
+      ]
+    },
+    {
+      "path": "CBS8-错误码-20230718.xlsx.sheets/sheet002-原始配置数据.csv",
+      "sha256": "fae9f89b765927418f295e3f3182c8dfacbbb77fb7159cfc449f1702c3893e0c",
+      "size": 143132,
+      "original_paths": [
+        "__assets__/CBS8-错误码-20230718.xlsx.sheets/sheet002-原始配置数据.csv"
+      ]
+    },
+    {
+      "path": "CBS8-错误码-20230718.xlsx.sheets/sheet003-错误码-模块-对应关系表.csv",
+      "sha256": "91caba74154e43ed7fbc312a52f482d0e5153eb4b0f638babcaf1bad8e951ac6",
+      "size": 1549,
+      "original_paths": [
+        "__assets__/CBS8-错误码-20230718.xlsx.sheets/sheet003-错误码-模块-对应关系表.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+      "sha256": "e8a5ea0eee1fab74a30576efa7753b02c233553443a9ad6f2ec65daa57b369c2",
+      "size": 6237,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet001-更新记录.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+      "sha256": "c6ab952ae9fb37259053828eea05617cf9b10e538a36cde3b31a2f4a12c74af1",
+      "size": 38273,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet002-202-对外支付.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+      "sha256": "a7f7cb5aa7e2399a98af2e9e6fe79bde985cf7e699d3da0a5f5fcee9a05f7195",
+      "size": 24024,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet003-203-代发.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+      "sha256": "e6e55ff424a57f0abeea3cf86d4acf0403f377811d99987cb95cb67b6b79baa4",
+      "size": 7929,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet004-201-代扣.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+      "sha256": "252bfaab8b9bc306cd0758c7b0ad1433912617cfa27620238d8ea1e36d5467ec",
+      "size": 8463,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.sheets/sheet005-枚举附录.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet001-更新记录.csv",
+      "sha256": "d1c689c2a6f08222d8c0898d5ae1b1e8f343fd1c9ba6dda8b40db7b29adef015",
+      "size": 7629,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet001-更新记录.csv",
+        "__assets__/ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet001-更新记录.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet002-对外支付.csv",
+      "sha256": "bcdab74278f3166cd03e01f965efe1fab52cbfbb7ba00d465f1d6400de5819ca",
+      "size": 92651,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet002-对外支付.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet003-代发.csv",
+      "sha256": "d2ea9e8458b04de26833cda5a5acdc25b2e3caf0a530277b9570522e615f23e7",
+      "size": 55139,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet003-代发.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet004-代扣.csv",
+      "sha256": "61bb23766a9b98b59d924457ac220b10c69d37dabb8e3fc6e8ecf2d721111582",
+      "size": 6935,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet004-代扣.csv",
+        "__assets__/ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet004-代扣.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet005-备付金支付.csv",
+      "sha256": "9685e6e204c8091a35208c7ee98bb008efff02a7f5a000a5cff6e668ff394b19",
+      "size": 4676,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet005-备付金支付.csv",
+        "__assets__/ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet005-备付金支付.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet006-联动支付.csv",
+      "sha256": "038657478b9224fa58d40f13a6e34631e3bee03a900acbb75c08894a5977d021",
+      "size": 26829,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet006-联动支付.csv",
+        "__assets__/ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet006-联动支付.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet007-枚举附录.csv",
+      "sha256": "7a0ca4da978de27f47aca31a9cc8d0ab9b99bb9f2204bf1f4f36e6f883ed0763",
+      "size": 8409,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet007-枚举附录.csv",
+        "__assets__/ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet007-枚举附录.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet008-WpsReserved_CellImgList.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-持续更新版.xlsx.sheets/sheet008-WpsReserved_CellImgList.csv",
+        "__assets__/ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet008-WpsReserved_CellImgList.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet002-对外支付.csv",
+      "sha256": "1911f452d40bda40d4017e260307d86aea58718201a2f2734dc2bc94eb05eafb",
+      "size": 96134,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet002-对外支付.csv"
+      ]
+    },
+    {
+      "path": "ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet003-代发.csv",
+      "sha256": "63476ccbd74d2e4c798fe3350b4e244fa5917bee1a2c0a63098db94909d407bf",
+      "size": 58868,
+      "original_paths": [
+        "__assets__/ERP对接各银行字段说明-请勿下载，以研发版为准.xlsx.sheets/sheet003-代发.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet001-首页.csv",
+      "sha256": "4cc92306a6043324a7d4e5be90da21d0cdf4206943a0f2311b636e4d4b0c8df3",
+      "size": 7005,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet001-首页.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet002-对外支付.csv",
+      "sha256": "0d2ec2b24b6e065b92d379841bc6f500d0938fd225357d0158b577310199a106",
+      "size": 68597,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet002-对外支付.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet003-编辑记录.csv",
+      "sha256": "0f7beaa5ee2f9884c70ea8e3585a3ae8253ff7a2d8eaff9873f09c6776a6d364",
+      "size": 3075,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet003-编辑记录.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet004-备付金支付.csv",
+      "sha256": "8a025be10dde2fc57d06e75025733908ad65c5971793a4ae0d0a3d40211a90f0",
+      "size": 4677,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet004-备付金支付.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet005-托管支付.csv",
+      "sha256": "fdde2e6af0552716dd890ff2ba08ae8ba5a2e3f9e7c484d7d3264ba6896c20ad",
+      "size": 3976,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet005-托管支付.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet006-联动支付_待补充_.csv",
+      "sha256": "95ac8e49662fca6bb0b448c7bb4d95211b03156264a2109c61efe326cc1415bc",
+      "size": 33961,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet006-联动支付_待补充_.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet007-代发.csv",
+      "sha256": "2c544aaaf457984238a210504b95479dfd4a6f232e1e6f288c97f8ee74eb5249",
+      "size": 45097,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet007-代发.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet008-联动代发.csv",
+      "sha256": "124bb38986fba065dc63f61c042c169e0e88224502d5931f4a4c3aff644055d5",
+      "size": 39513,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet008-联动代发.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet009-代扣.csv",
+      "sha256": "5b574c35919aeafd08f73f19e2f9b66e829a901c54736c20bc7596a918ae17ed",
+      "size": 10321,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet009-代扣.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet010-枚举附录.csv",
+      "sha256": "31fd5745934b25a660caf827e639c6d1451f269b0994c657e184260749339fe9",
+      "size": 16482,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet010-枚举附录.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet011-中行银行号.csv",
+      "sha256": "24ea6c40b9769d035d2ba3410249448961de288aaa2235f3d19534a793884f9c",
+      "size": 730806,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet011-中行银行号.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet012-联行号.csv",
+      "sha256": "25fcbc0111c41f8908e5ded2f66458f80e748265fa4c19871970ee0109909507",
+      "size": 16988971,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet012-联行号.csv"
+      ]
+    },
+    {
+      "path": "ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet013-钱包支付.csv",
+      "sha256": "f810610556a08a8874067c106b651b779d4f9229dd7fed616af08baecc50213e",
+      "size": 2520,
+      "original_paths": [
+        "__assets__/ERP文档支付接口银行说明-20251114.xlsx.sheets/sheet013-钱包支付.csv"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "880f6593b2458b914cb54fdb33d518171c8c90c0f42906906072da3f6639ae0a",
+      "size": 1138,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image1.png",
+      "sha256": "475e45063e14fb91978da4402c26a4877de8473bfab7cefedfe6ceb743ff4200",
+      "size": 44631,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image1.png",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image1.png",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image1.png"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image2.png",
+      "sha256": "52a488197116d08cfac9f19f887b6672f3f98c0129985d004af412588fe05255",
+      "size": 30717,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image2.png",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image2.png",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image2.png"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image3.png",
+      "sha256": "df5b5e8ec11fa4bcffd25e422621a13f060f9026a7caf1903311cd31dea522aa",
+      "size": 79808,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image3.png",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image3.png",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image3.png"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image4.png",
+      "sha256": "c4bccbba4f31a15923088c6079370ce433c6559781932fb5160ab99c72e16280",
+      "size": 47844,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image4.png",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image4.png",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image4.png"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image5.svg",
+      "sha256": "cbdd2be9b99a36adacb4926d63a9b834a25289ab2c96194403b4ae69f34fa7dd",
+      "size": 1674,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image5.svg",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image5.svg",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image5.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image6.svg",
+      "sha256": "22970fe697f383abcb495fb13ddb6886893ce767b23f107fc2067978cd375e95",
+      "size": 2510,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image6.svg",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image6.svg",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image6.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image7.svg",
+      "sha256": "48932eeea7e0f898c4bb21936ea0b1311e1599dead7f19d610393b89f774b3a9",
+      "size": 1670,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image7.svg",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image7.svg",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image7.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image8.svg",
+      "sha256": "ac02fe8f55c51141f7fbe528c6e55792b4583de3a59675af4c8564103ed4b518",
+      "size": 1668,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image8.svg",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image8.svg",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image8.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/image9.svg",
+      "sha256": "51e005b62c8f934742d47d82e48d2d59a160151c10cf2da327bddbdb0041c3d6",
+      "size": 1668,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/image9.svg",
+        "__assets__/业务接口文档-公共设置-20250925.docx/image9.svg",
+        "__assets__/业务接口文档-公共设置-20260122.docx/image9.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/中行银行号.xlsx.md",
+      "sha256": "55aa844bff8afeaa03bf684ca094e0a2901c5f7c3bb52850995bd8957799547a",
+      "size": 473,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/交易代码.xls.md",
+      "sha256": "b4ba69299db3c6ce6576e3cde29d7c0c2a3e90d44f77f7f54ab868c94295d5cd",
+      "size": 361,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/城市码.xlsx.md",
+      "sha256": "95654449a9de58b013e1f2907f20941ba8e630cbb793a05e6ec3ef67939b965f",
+      "size": 343,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250313.docx/省份码.xlsx.md",
+      "sha256": "9b47a765968b19796d4ad263c5e25ebda6d33e3141cb6a6c10160bf79ef4aeaf",
+      "size": 351,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250925.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "858be0ef569f31ed5c805c6c10d4408c88b5a9a052d2b765ae086e53d34ae85f",
+      "size": 1138,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250925.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250925.docx/中行银行号.xlsx.md",
+      "sha256": "b1fb5fa07257fde30ce7cce7dd6f3161e9a88a290f8991790f31297b65714005",
+      "size": 473,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250925.docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250925.docx/交易代码.xls.md",
+      "sha256": "f5a42f71e0687c8b2f6107c6f40aeb6c16fc9ee5bc3c609181e5434de6e92838",
+      "size": 361,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250925.docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250925.docx/城市码.xlsx.md",
+      "sha256": "14cbd83fb32dfd2990cfe8d199c30efe968edd53de2de9a006932dfeb01ad200",
+      "size": 343,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250925.docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20250925.docx/省份码.xlsx.md",
+      "sha256": "791050e5c5be6af1b5ba7a580fac464544b87d91bca2656b6d77f7fbf80dac79",
+      "size": 351,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250925.docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20260122.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "1d430d4c2f683c5dc496754da36e387faa587c293dc8e6d22ebf734e4d09d473",
+      "size": 1138,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20260122.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20260122.docx/中行银行号.xlsx.md",
+      "sha256": "0ee8a73d783e236aa042e5422ae73233e1a95136f6c49a253313dcf9d33f42e5",
+      "size": 473,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20260122.docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20260122.docx/交易代码.xls.md",
+      "sha256": "9e2ded691c32d2f789b20da555691135c1d725dda96860ec4c82a6952824fecc",
+      "size": 361,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20260122.docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20260122.docx/城市码.xlsx.md",
+      "sha256": "1b9f51b5d94c42412944222f7ec370e73f9dbe1024f9a30f9927bedc9fc70496",
+      "size": 343,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20260122.docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-公共设置-20260122.docx/省份码.xlsx.md",
+      "sha256": "027ba378223e8b980679e05951b8577bfcdad78289838c7aa2edcc55f7c6b0de",
+      "size": 351,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20260122.docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "09648ea0c62cd233f8cd03fc6c660dca31360e8f47d372c793aaa6d115516106",
+      "size": 1138,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/image1.png",
+      "sha256": "5311fc36ac420eb55c48e4baf990b228fc24540997aaf8250830817eb06de717",
+      "size": 98839,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/image1.png",
+        "__assets__/业务接口文档-支付管理-20251226.docx/image1.png"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/image2.svg",
+      "sha256": "750d3bdaff9bd25f508c2b145f7e70e22cdc3c6a0bf57cfc0e4f5797bbe4407e",
+      "size": 1674,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/image2.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/image3.svg",
+      "sha256": "c7e0666664b1ba1a27cb8a5e6994fdb3224ba610c171c07111b448ca2b193af0",
+      "size": 2510,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/image3.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/image4.svg",
+      "sha256": "bf9df35f2dddfe1cf571be6c764368e5bfc4f2471ada01650be4a43c5de9503a",
+      "size": 1670,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/image4.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/image5.svg",
+      "sha256": "b9b1951d4cb5ad3daa41d38d80250bf39fa552a6b7ace572dd1f0f763c3f11bc",
+      "size": 1668,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/image5.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/image6.svg",
+      "sha256": "d910816a620d1eb1fb8ed9e1765378351aca0f4f4d47cbf58eaf9b8d37ce1551",
+      "size": 1668,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/image6.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/中行银行号.xlsx.md",
+      "sha256": "510d2ffcb249923077215068a070c734843dee64789dccb557321dd5876f24b1",
+      "size": 473,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/交易代码.xls.md",
+      "sha256": "50320106209398968d00710e3c67bce745be8d77ac3e41dd223fbf9dc7d8ef60",
+      "size": 361,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/城市码.xlsx.md",
+      "sha256": "01f57bf8ed336ce21f996e0c3c573be39338959502ed26d74c199e741f137cdb",
+      "size": 343,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251011.docx/省份码.xlsx.md",
+      "sha256": "e8618b96e7d95eb6de86ca1d5463d1aea0beb1c868f5eeadab123db737f04c3c",
+      "size": 351,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251011.docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "2545c9ccb12b534eff4661b50dc0c6a37472181934479e62799c04050a1be16c",
+      "size": 1138,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/image2.png",
+      "sha256": "9c0725e9fd77e588a335e91deaa8a30e652e3d2f45b523cd9dc7c934267451be",
+      "size": 72164,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/image2.png"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/image3.svg",
+      "sha256": "e0c04f46fe8cea6f13a342d6ad151a4ddc8785e500af0e4e3b528dbbba5cdeb8",
+      "size": 1674,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/image3.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/image4.svg",
+      "sha256": "542ebb226dc15d2f4a7d301dc07623b99b0172d9c5820b0c83128a37ecae43e0",
+      "size": 2510,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/image4.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/image5.svg",
+      "sha256": "bc111ecd4aa879aa438f060aa49c6494053cfd4c6ca4c346b5cc7a826f87c652",
+      "size": 1670,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/image5.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/image6.svg",
+      "sha256": "19db32672fd71a67afc73cedc8a19c71338d43f177fc574e5c8acb74c7f1388f",
+      "size": 1668,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/image6.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/image7.svg",
+      "sha256": "cd6df1496e22d4c1de64e8716e2cf1888c28e64833f2bd2f17973a396904a66f",
+      "size": 1668,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/image7.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/中行银行号.xlsx.md",
+      "sha256": "ab23cc511a43ab752ca98e0c796296fc27e6896bc0b7472970e7e7ea208945e9",
+      "size": 473,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/交易代码.xls.md",
+      "sha256": "90d9e9122b67d7a0d809d9434f7e17949b9c2146d76c9b229a6b9e1f907eef48",
+      "size": 361,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/城市码.xlsx.md",
+      "sha256": "3e600a9b87ad14f41a4d55597d2338daab3562ce58ba9da1d7f286c2f4723c29",
+      "size": 343,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-支付管理-20251226.docx/省份码.xlsx.md",
+      "sha256": "07408610c744fa116270136b18230648eb7a9a40ccab472194a25cdad68143f0",
+      "size": 351,
+      "original_paths": [
+        "__assets__/业务接口文档-支付管理-20251226.docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "e6791e7051d7fe39d1591488ecbf17eb22b7155fcc0593d0a0c000b358ce8c46",
+      "size": 1139,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/image1.svg",
+      "sha256": "8066a9300c213b4f84004f4e550a988d2a757fffecc33c9c5a20f64a2883d37d",
+      "size": 1674,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/image1.svg",
+        "__assets__/业务接口文档-账户管理-20250903.docx/image1.svg",
+        "__assets__/业务接口文档-账户管理-20260106.docx/image1.svg",
+        "__assets__/业务接口文档-账户管理-20260316.docx/image1.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/image2.svg",
+      "sha256": "7b18da02e255a1b77f3e6bce92f53e81a47845b59fc4b622f6f125258a754102",
+      "size": 2510,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/image2.svg",
+        "__assets__/业务接口文档-账户管理-20250903.docx/image2.svg",
+        "__assets__/业务接口文档-账户管理-20260106.docx/image2.svg",
+        "__assets__/业务接口文档-账户管理-20260316.docx/image2.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/image3.svg",
+      "sha256": "28667fbd819523eacdea88a98b5c51119dd105a235430233147142eaed213315",
+      "size": 1670,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/image3.svg",
+        "__assets__/业务接口文档-账户管理-20250903.docx/image3.svg",
+        "__assets__/业务接口文档-账户管理-20260106.docx/image3.svg",
+        "__assets__/业务接口文档-账户管理-20260316.docx/image3.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/image4.svg",
+      "sha256": "ac80f1a38cbdc117210a3a80fae876a94c69f71c5bd19562578d3e0eaaedfdf3",
+      "size": 1668,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/image4.svg",
+        "__assets__/业务接口文档-账户管理-20250903.docx/image4.svg",
+        "__assets__/业务接口文档-账户管理-20260106.docx/image4.svg",
+        "__assets__/业务接口文档-账户管理-20260316.docx/image4.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/image5.svg",
+      "sha256": "0a62502bdb0290c7e43e8dd135952febe98d37c807b8ead9846b69dbc61e9665",
+      "size": 1668,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/image5.svg",
+        "__assets__/业务接口文档-账户管理-20250903.docx/image5.svg",
+        "__assets__/业务接口文档-账户管理-20260106.docx/image5.svg",
+        "__assets__/业务接口文档-账户管理-20260316.docx/image5.svg"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/中行银行号.xlsx.md",
+      "sha256": "57ccdcde4400f66bb742db5d752aa79de58fbaec809ab1f5c07992a25b23b687",
+      "size": 474,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/交易代码.xls.md",
+      "sha256": "fe4dc21a9890aae645264d2e9b18a40428f088371e425394bab0db69babf3e07",
+      "size": 362,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/城市码.xlsx.md",
+      "sha256": "47b82ad66ea1d99599289a9dcc993c439aad2e57f33f7d155b347d277503494a",
+      "size": 344,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-收款管理-20250902 .docx/省份码.xlsx.md",
+      "sha256": "f148bcb46e81a41a34af7609b6dfd915661399f2a0c26ae1a8f1e641a8506216",
+      "size": 352,
+      "original_paths": [
+        "__assets__/业务接口文档-收款管理-20250902 .docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20250320.docx/image1.png",
+      "sha256": "07d701cf98625ea6611cd07ef8332403d4dbf47e865609543fe39d4fd81ca50b",
+      "size": 2231,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20250320.docx/image1.png"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20250903.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "37a595690dbfcda893e0927a4e38ee3c4061e4f7cab3832f01e802b395ac545a",
+      "size": 1138,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20250903.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20250903.docx/中行银行号.xlsx.md",
+      "sha256": "cf990745022ae9ca5f7cd78e65f8b0f3715c67872f8074dc86bd29ae5e5cc46b",
+      "size": 473,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20250903.docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20250903.docx/交易代码.xls.md",
+      "sha256": "b3ca935df8bc2aae862aab390949328e0ea8beeb020978c71eb121f3441c1387",
+      "size": 361,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20250903.docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20250903.docx/城市码.xlsx.md",
+      "sha256": "00f52af8917477df256b58d74208c6084f02a729e21e98d4af8499f1b72352e9",
+      "size": 343,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20250903.docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20250903.docx/省份码.xlsx.md",
+      "sha256": "62f65642366afe4357e310ebc25a7490a6dced7511b281462c84e7c1243976e7",
+      "size": 351,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20250903.docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260106.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "e2996fedc3d3dbfb463a8482e046a652765637014b19ee57debdaa56bf655fae",
+      "size": 1138,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260106.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260106.docx/中行银行号.xlsx.md",
+      "sha256": "d5952656811bbd5916076964d95f04494c3109b6a13d1cfd7a3683ab63242ad5",
+      "size": 473,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260106.docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260106.docx/交易代码.xls.md",
+      "sha256": "d25e68fac74a66aa7186c0ab68d72853bbff5644edf8bdc9e1ad73a748c7ddec",
+      "size": 361,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260106.docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260106.docx/城市码.xlsx.md",
+      "sha256": "6b52d273951c70e47df3d716a323827c5f6a093fe8b5722e3a4d9d910f80f301",
+      "size": 343,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260106.docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260106.docx/省份码.xlsx.md",
+      "sha256": "646ae8c2a4fee377b46451a71a0550151670500509887827bde9e0a1189fbc91",
+      "size": 351,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260106.docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260316.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md",
+      "sha256": "ef7dc394856587b1dad25eb91afe6786792d2e81aed64898b1562edc31635cd1",
+      "size": 1138,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260316.docx/ERP对接各银行字段说明-持续更新版-0612.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260316.docx/中行银行号.xlsx.md",
+      "sha256": "0f4711525f97942cb6e47810a5ed3dbb3571eb760ef32f206d80f3cda2ae4ba4",
+      "size": 473,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260316.docx/中行银行号.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260316.docx/交易代码.xls.md",
+      "sha256": "1a3c8ab121f8ed518ad72b55d66f5141c3b405e4c48915c57c7d8529770a4a8a",
+      "size": 361,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260316.docx/交易代码.xls.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260316.docx/城市码.xlsx.md",
+      "sha256": "fb56e5255c20745dd1559d25c4db714b59739fca795489e6731f2ef87a4e54f9",
+      "size": 343,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260316.docx/城市码.xlsx.md"
+      ]
+    },
+    {
+      "path": "业务接口文档-账户管理-20260316.docx/省份码.xlsx.md",
+      "sha256": "dca29157af592fef82d095637e1069d877986a1dd7fb3324f216ec77b8c616c3",
+      "size": 351,
+      "original_paths": [
+        "__assets__/业务接口文档-账户管理-20260316.docx/省份码.xlsx.md"
+      ]
+    },
+    {
+      "path": "中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+      "sha256": "6f3d16db810104faad50900f152a439ff789b2541247004269606ed58cc6ff95",
+      "size": 618875,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/中行银行号.xlsx.sheets/sheet001-Sheet1.csv"
+      ]
+    },
+    {
+      "path": "中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+      "sha256": "0339f76d1af2362db133429d4b51d1e85e35c4456009b740c4d1bc215b1a4fd7",
+      "size": 731198,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/中行银行号.xlsx.sheets/sheet002-Sheet2.csv"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image10.png",
+      "sha256": "e4422e53780b3f1a09ba2b424b26df246e4d5448a77913cc629650b28abfe009",
+      "size": 172450,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image10.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image11.png",
+      "sha256": "dc2e4d994c9589d9d002ac4626ce303a4806b644c24d4c1ad3fe0af3e09b743a",
+      "size": 118670,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image11.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image12.png",
+      "sha256": "78087f3f0e1c34e4a48550fde65788e4934e02a977c19b4e7df10e0bda800ad1",
+      "size": 9448,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image12.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image13.png",
+      "sha256": "619fbeffa4ce0048283cade2f35bdeb0590caf5afcd4ba13a2e80ad9520041a1",
+      "size": 57214,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image13.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image14.png",
+      "sha256": "810f6a8bbd6b50032a7096e3de15b7cf3981b2e265dc3265eca410859728144a",
+      "size": 46608,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image14.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image15.svg",
+      "sha256": "fcdc657de7713a7825cdfe8a09ba816b8f35f9d616f0e1e40cd24fd4b7d8c6c4",
+      "size": 2022,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image15.svg"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image16.png",
+      "sha256": "5b9db1cd8fa53265f8102ee9ce1a4c59e0ffd0ff5a5c33de2bf95d4ca9e50699",
+      "size": 59796,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image16.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image17.svg",
+      "sha256": "99d1199e023bf3857db89e3b82d233d57eb617747f5e3cd9a6be774e28cb4ebc",
+      "size": 2022,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image17.svg"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image18.svg",
+      "sha256": "63b406a740c798382820f39a50f4a297aca8e8aa15bfe468a973a6396fc37a92",
+      "size": 1670,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image18.svg"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image19.svg",
+      "sha256": "769ed7b38973ffd906e867c5691f7bcb73314f73268347a468ab5b0b6fffe98f",
+      "size": 1670,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image19.svg"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image2.wmf",
+      "sha256": "838cefa83cf56fbbf97fca9b2c63905cad8ea0aa2bbeb3741cfacf83f722ad04",
+      "size": 2934,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image2.wmf"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image3.png",
+      "sha256": "72077b83a8b1962131e8c6cac69b2c2716f8ac9c5f56681bf119c967ec6e4fd3",
+      "size": 74115,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image3.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image4.png",
+      "sha256": "589c0e52c567d57fabd5fc0ae4afd54eb405bbd34d14be33c547dcf215602af6",
+      "size": 78441,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image4.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image5.png",
+      "sha256": "661041c1166adbf905581468487e2c5efd3d23739f28c9f7abc932abca8d993f",
+      "size": 216996,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image5.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image6.png",
+      "sha256": "eeb3006177cdddf1f161bbbedf1e307f447f0694a8427c6ad1dcd312b3085ac9",
+      "size": 61938,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image6.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image7.png",
+      "sha256": "7a529fd2e70d0799d65e2852cbbb73e1bc22eeca09645e233c6f23ac895148b5",
+      "size": 335967,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image7.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image8.png",
+      "sha256": "0d10eeca3dc1c5cdfb37bd4ad7889940a3ad944b454e9c700deb74741e94f919",
+      "size": 91209,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image8.png"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/image9.svg",
+      "sha256": "cdac6d9c79b4f9c7a8ceb02d1f1bb25a67b31a0c1fc8e2af4b1b8e223e29fd61",
+      "size": 2021,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/image9.svg"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/oleObject1.xls.md",
+      "sha256": "09a7d6d20db56d032266538e03444a1ace129756044438ee42114232bb82234b",
+      "size": 377,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/oleObject1.xls.md"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/oleObject2.xls.md",
+      "sha256": "5dfc96e8bcf7e1b6c4b979a8bb2e6c18e4cc153ff04656fc2e18c6e2bef9f1a6",
+      "size": 376,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/oleObject2.xls.md"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/oleObject3.xls.md",
+      "sha256": "d1a8a336c0ff36c78a9680f796a5217538a037af1d22cc4a8799455b60f04e80",
+      "size": 377,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/oleObject3.xls.md"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/oleObject4.xls.md",
+      "sha256": "cbf5bcb715751910ecd12ee558fe495c81aaad09ba0e901c5f06891006c0aba4",
+      "size": 376,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/oleObject4.xls.md"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/oleObject5.xls.md",
+      "sha256": "78bfab7dd4b8219ecb0a45c6c6701f41a4dc2af0ba7c3d8133e30d99135da95f",
+      "size": 376,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/oleObject5.xls.md"
+      ]
+    },
+    {
+      "path": "主动通知对接文档V3.5.docx/oleObject6.xls.md",
+      "sha256": "de87b7c3f002f8c7df447714bc1cd319ffe9d622e15db619ba20939284a69d6e",
+      "size": 376,
+      "original_paths": [
+        "__assets__/主动通知对接文档V3.5.docx/oleObject6.xls.md"
+      ]
+    },
+    {
+      "path": "交易代码.xls.sheets/sheet001-1117脚本.csv",
+      "sha256": "05a69ad0d91cd0fd4b53565df0610edbf3422856388b3c34a659ede44b55516d",
+      "size": 48169,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/交易代码.xls.sheets/sheet001-1117脚本.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/交易代码.xls.sheets/sheet001-1117脚本.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/交易代码.xls.sheets/sheet001-1117脚本.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/交易代码.xls.sheets/sheet001-1117脚本.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/交易代码.xls.sheets/sheet001-1117脚本.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/交易代码.xls.sheets/sheet001-1117脚本.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/交易代码.xls.sheets/sheet001-1117脚本.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/交易代码.xls.sheets/sheet001-1117脚本.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/交易代码.xls.sheets/sheet001-1117脚本.csv"
+      ]
+    },
+    {
+      "path": "交易代码20240918.xlsx.sheets/sheet001-0.csv",
+      "sha256": "108c07c0c3b0759579b47194d83c540f22a87e6fc0bc2b286d4ccc36cac0c717",
+      "size": 81798,
+      "original_paths": [
+        "__assets__/交易代码20240918.xlsx.sheets/sheet001-0.csv"
+      ]
+    },
+    {
+      "path": "城市码.xlsx.sheets/sheet001-t_city.csv",
+      "sha256": "b745aff26383c5bc0eed82704e98ea0eeffd249fefd0b47a8aaf13d7e0ddb163",
+      "size": 112487,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/城市码.xlsx.sheets/sheet001-t_city.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/城市码.xlsx.sheets/sheet001-t_city.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/城市码.xlsx.sheets/sheet001-t_city.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/城市码.xlsx.sheets/sheet001-t_city.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/城市码.xlsx.sheets/sheet001-t_city.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/城市码.xlsx.sheets/sheet001-t_city.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/城市码.xlsx.sheets/sheet001-t_city.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/城市码.xlsx.sheets/sheet001-t_city.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/城市码.xlsx.sheets/sheet001-t_city.csv"
+      ]
+    },
+    {
+      "path": "省份码.xlsx.sheets/sheet001-t_province.csv",
+      "sha256": "ccd3dcde126db34a98ac33bf6fba15628f0e53af9f0cdaae4c525fd68f45afcd",
+      "size": 568,
+      "original_paths": [
+        "__assets__/业务接口文档-公共设置-20250313.docx/省份码.xlsx.sheets/sheet001-t_province.csv",
+        "__assets__/业务接口文档-公共设置-20250925.docx/省份码.xlsx.sheets/sheet001-t_province.csv",
+        "__assets__/业务接口文档-公共设置-20260122.docx/省份码.xlsx.sheets/sheet001-t_province.csv",
+        "__assets__/业务接口文档-支付管理-20251011.docx/省份码.xlsx.sheets/sheet001-t_province.csv",
+        "__assets__/业务接口文档-支付管理-20251226.docx/省份码.xlsx.sheets/sheet001-t_province.csv",
+        "__assets__/业务接口文档-收款管理-20250902 .docx/省份码.xlsx.sheets/sheet001-t_province.csv",
+        "__assets__/业务接口文档-账户管理-20250903.docx/省份码.xlsx.sheets/sheet001-t_province.csv",
+        "__assets__/业务接口文档-账户管理-20260106.docx/省份码.xlsx.sheets/sheet001-t_province.csv",
+        "__assets__/业务接口文档-账户管理-20260316.docx/省份码.xlsx.sheets/sheet001-t_province.csv"
+      ]
+    }
+  ]
+}

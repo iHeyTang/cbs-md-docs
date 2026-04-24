@@ -1,0 +1,1101 @@
+直联版本,客户端界面要素,,HTTP,,填写规范,是否必填,备注
+,概要,明细,概要,明细,,,
+"所有银行
+公共部分",业务参考号,,referenceNum,,String(50),Y,为防止重复支付，业务去重字段，由调用方确保唯一
+,业务类型,,busType,,String(3),Y,"201-代扣
+203-代发；例如：代发类型传值：203"
+,付款账号,,payAccount,,String(35),Y,
+,金额,,amount,,"demical(15,2)",Y,整数部分最长13位，小数部分定长2位
+,币种,,currency,,String(2),Y,"见附录币种枚举；
+示例：人民币传值：10"
+,期望支付时间,,expectTime,,DateTime,N,"期望在CBS系统中发出指令的时间，不填默认为立即发出
+格式：yyyy-mm-dd HH:mm:ss"
+,,收款账号,,dtlRevAccount,String(35),Y,
+,,收款账户名称,,dtlRevName,String(62),Y,
+,,每笔明细的金额,,dtlAmount,"BigDemical(15,2)",Y,
+,,收款账号银行号|地区码,,dtlRevBankArea,String(30),N,dtlRevBankArea 默认可以不传
+,,明细序号,,dtlSeqNum,int,N,不传默认从1开始递增
+,,收方开户行名称,,dtlRevBankName,String(120),N,
+招商银行（CMB-U）,该笔支付用途,,purpose,,String(42),Y,最大支持汉字个数（N-2）/2，即20，如果中文中还夹杂着英文字符或者数字，则计算字符串长度时需要分段处理。比如“中国TCL集团”，该字符串长度为15，即对每段汉字的长度都要做加2处理
+,该笔支付备注,,summary,,String(200),N,"代发渠道=205 String(100) 必填
+代发渠道!=205 String(200) 非必填"
+,公私标志,,personalFlag,,String(1),N,1-对私，0-对公
+,代发渠道,,bankExtend5,,String(3),Y,"字段说明
+String(3)
+代发渠道：
+201 代发 
+202 超网代发
+203 代发工资 
+204 超网代发工资
+205-薪福通代发
+206-智能路由-代发其他
+207-智能路由-代发工资
+跟招行签约代工资协议的话，就用代发工资接口；签约了其他的代发协议，用代发其他接口；（智能路由需要在直联开启新代发配置）"
+,付方地区码,,bankExtend6,,String(2),N,
+,代发信息,,bankExtend8,,String(60),N,"枚举见《招行代发信息枚举》
+当代发渠道为201、202时必填
+传值如：代发其他"
+,子单元编号,,bankExtend9,,String(20),N,代发或超网代发时，不需要此字段，传入后默认为空
+,记账方式,,bankExtend11,,String(1000),,填: N 或者  Y  （N-汇总记账，Y-单笔记账）1.同网银的“智能记账代发”功能， 需向总行申请开通企业白名单后使用； 2.单笔记账：依据明细生成多笔流水及回单，将展示具体收款人信息，请评估薪资保密需求； 3.汇总记账：仅生成一笔汇总交易流水及回单。
+,,是否跨行,,dtlBankFlag,String(1),N,"Y：跨行、N：同行
+代发，代发工资不填默认为同行"
+,,联行号,,dtlCnapsCode,String(12),N,同行跨行都是非必填
+,,明细摘要,,dtlRemark,String(42),N,"代发渠道!=205 String(42)
+代发渠道=205 String(200)
+最大支持汉字个数（N-2）/2，即20，如果中文中还夹杂着英文字符或者数字，则计算字符串长度时需要分段处理。比如“中国TCL集团”，该字符串长度为15，即对每段汉字的长度都要做加2处理"
+,,收款账号,,dtlRevAccount,String(35),Y,
+,,收款开户地,,dtlRevBankCity,String(62),N,"他行户口开户地
+当代发渠道：202 （不填）
+当代发渠道：204 （不填）
+跨行代发必填，填收方开户行城市名称:例如 深圳市；"
+,,收款开户行,,dtlRevBankName,String(62),N,"他行户口开户行
+当代发渠道：202 （不填）
+当代发渠道：204 （不填）
+跨行代发必填，具体行名，例如招商银行深圳蛇口支行"
+上海浦东发展银行（PDB-N),该笔支付用途,,purpose,,String(60),Y,"代发工资：String(200)
+BBH1：String(60)"
+,该笔支付备注,,summary,,String(22),N,"代发工资：String(200)
+BBH1：String(22)"
+,公私标志,,personalFlag,,String(1),Y,"1-对私，0-对公
+代发：必填"
+,项目编号,,bankExtend1,,String(8),N,"项目编号String(8)，
+代发类型为 空字符串时必传
+代发类型为""203""时不传
+代发类型为""BBH1""时不传"
+,项目名称,,bankExtend3,,String(60),N,普通代发必填
+,接口类型,,bankExtend5,,String(3),Y,"代发类型 String(3)
+203：代发工资
+BBH1： 新同跨行代发"
+,单位编号/交易客户号,,bankExtend6,,String(8),N,"代发类型为""203""时，单位编号String(8)必传
+代发类型为""BBH1""时，交易客户号String(10)非必填"
+,代发信息\费项编码,,bankExtend8,,String(4),Y,"必填
+代发信息\费项编码
+1001 其它代发/1002代发工资/1003代发奖金"
+,单位编号,,bankExtend10,,String(1000),N,"单位编号
+代发类型为""BBH1""时：String(8) 必传 ；
+代发类型为空或“203”不传"
+,,是否跨行,,dtlBankFlag,String(1),Y,"必填
+代发工资：只支持同行
+BBH1：非必填，支持同行、跨行"
+,,联行号,,dtlCnapsCode,String(30),N,跨行必填
+,,明细用途,,dtlPurpose,String(128),N,"代发工资：String(200)，非必填
+BBH1：String(22),非必填"
+,,明细摘要,,dtlRemark,String(500),N,"代发工资：String(17)
+BBH1：String(200)"
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款开户地,,dtlRevBankCity,String(60),N,
+,,收款开户行,,dtlRevBankName,String(200),N,"代发工资：不传；
+BBH1：String(60);"
+,,收方户名,,dtlRevName,String(200),Y,"必填
+
+代发工资：String(62)
+BBH1:String(128)",
+中国光大银行N版(CEB-N),付款账号,,payAccount,,String(30),Y,
+,该笔支付用途,,purpose,,String(100),Y,
+,该笔支付备注,,summary,,String(200),N,
+,公私标志,,personalFlag,,String(1),N,
+,单位编号,,bankExtend1,,String(8),Y,目前为：00000000（银行接口备注）
+,业务种类,,bankExtend5,,String(1),Y,0-代发工资;1-其它代发
+,客户账号类型,,bankExtend8,,String(1),Y,0-对公账号 ;A- 一次性代销账序号; B-丁种账序号
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(30),N,
+,,明细用途,,dtlPurpose,String(200),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账号,,dtlRevAccount,String(35),Y,
+,,证件号码,,dtlExtend1,String(256),N,
+中国民生银行N版(CMC-N),付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(200),Y,"当付款类型为2时：
+311 报销费用——差旅费
+312 报销费用——办公费
+313 报销费用——水电费
+314 报销费用——通讯费
+315 报销费用——交通费
+316 报销费用——报刊费
+317 报销费用——餐费
+318 报销费用——医药费
+319 报销费用——会议费
+341 个人投资本金和收益
+342 个人债券产权转让收益
+343 个人贷款转存
+344 证券结算金期货保证金
+345 个人继承、赠予款项
+346 保险理赔、保费退还
+347 个人纳税退还
+348 农副矿产品销售收入
+349 银联资金清算
+374 其他合法收入——律师费
+375 其他合法收入——资金退还
+376 其他合法收入——拆迁补偿款
+377 其他合法收入——垫付资金
+378 其他合法收入——柜台销售结算款
+379 其他合法收入——网上交易款
+380 其他合法收入——小件商品销售收入
+381 制片费
+382 个人合法收入--公积金
+383 个人合法收入--奖助学金
+384 个人合法收入--退学费
+385 报销费用--日常报销费用
+386 报销费用--日常经营费用
+388 案件费
+389 投资赎回款
+390 投资退款
+391 投资分红
+392 其他合法收入——工程款
+393 其他合法收入——租赁费
+394 其他合法收入——运费
+395 个人合法收入-公积金
+396 代收货款
+
+当付款类型为1时：
+4111 工资奖金"
+,付款类型,,bankExtend5,,String(1),Y,1-代发工资，2-费用报销
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(30),N,同行时可不传联行号，跨行必传
+,,收款账号,,dtlRevAccount,String(35),Y,
+,,收款开户行,,dtlRevBankName,String(200),N,跨行必填
+中国农业银行（ABC-U）,该笔支付用途,,purpose,,String(200),N,"代发类型为200、201为String（200）；
+代发类型为IBBF23为String（30）
+都非必填"
+,该笔支付备注,,summary,,String(200),N,
+,银行备用字段,,bankExtend1,,String(30),N,账簿号String（10），代发类型为IBBF23时填写，其他类型不填写，非必填
+,银行备用字段,,bankExtend2,,String(256),Y,"代发类型，必填，填对应数字
+201-费用报销，
+200-同行代发工资，
+IBBF23-跨行代发，"
+,银行备用字段,,bankExtend8,,String(1000),N,"业务种类代码String（8），
+支付类型为IBBF23时必填，其他支付类型不填，填数字。
+代收其他款项:99000000 ;无目标方合约代收:99010000 ;代收保费:99010001 ;代收水费:99010002 ;代收电费:99010003 ;代收服务费:99010004 ;代收货费:99010005 ;代理租赁收款:99010006 ;代理汽车金融收款:99010007 ;跨行代收:99010008 ;代收其他款项:99019999 ;工资发放:99020001 ;费用报销:99020002 ;代付保费:99020003 ;代理租赁付款:99020006 ;代理汽车金融付款:99020007 ;代付其他:99029999 ;代理财政非税收入:99999998 ;代收付其他:99999999"
+,,是否跨行,,dtlBankFlag,String(1),N,"代发类型为201时：非必填，只支持同行；
+代发类型为200时：非必填，只支持同行；
+代发类型为IBBF23时：必填，只支持跨行；"
+,,联行号,,dtlCnapsCode,String(30),N,"代发类型为201时：非必填，String（30）；
+代发类型为200时：非必填，String（30）；
+代发类型为IBBF23时：必填，String（12）；"
+,,明细用途,,dtlPurpose,String(128),Y,"代发类型为201时：必填，String（25）；
+代发类型为200时：必填，String（25）；
+代发类型为IBBF23时：必填，String（60）；"
+,,明细摘要,,dtlRemark,String(500),N,String(200)
+,,收款账号,,dtlRevAccount,String(35),Y,"代发类型为201时：必填，String（30）；
+代发类型为200时：必填，String（30）；
+代发类型为IBBF23时：必填，String（35）；"
+,,收款开户行,,dtlRevBankName,String(200),Y,代发类型为IBBF23时：必填，String（70）；其他类型不填
+,,收款账户名称,,dtlRevName,String(128),Y,"代发类型为201时：必填，String（60）；
+代发类型为200时：必填，String（60）；
+代发类型为IBBF23时：必填，String（128）；"
+,,备用字段,,dtlExtend1,String(256),Y,"加急标志，String(1),0：普通（默认；1：加急；
+代发类型为IBBF23时：必填，其他代发类型不填；"
+光大银行（CEB-N）,付款账号,,payAccount,,String(30),Y,
+,该笔支付用途,,purpose,,String(100),Y,
+,单位编号,,bankExtend1,,String(8),Y,目前为：00000000（银行接口备注）
+,业务种类,,bankExtend5,,String(1),Y,"必填
+0-代发工资
+1-其它代发"
+,客户账号类型,,bankExtend8,,String(1),Y,"必填
+0：对公账号 A：一次性代销账序号 B：丁种账序号"
+,,是否跨行,,dtlBankFlag,String(1),N,Y-是，N-否
+,,明细用途,,dtlPurpose,String(200),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+,,联行号,,dtlCnapsCode,String(30),N,
+,,证件号码,,dtlExtend1,String(256),N,
+齐鲁银行（QLB-A）,币种,,currency,,String(2),Y,只支持人民币
+,付款账号,,payAccount,,String(32),Y,
+,用途,,purpose,,String(40),Y,
+,摘要,,summary,,String(200),N,
+,代发年月,,bankExtend1,,String(256),Y,传值示例：2023-01
+,,是否跨行,,dtlBankFlag,String(1),Y,只支持同行，固定传N
+,,明细用途,,dtlPurpose,String(75),N,
+,,联行号,,dtlCnapsCode,String(30),N,
+,,收款账号,,dtlRevAccount,String(32),Y,
+建设银行（CCB-M&CCB-T）,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(200),N,非必填
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(30),N,跨行和非跨行均为非必填
+,,明细用途,,dtlPurpose,String(200),N,
+,,银行名称,,dtlRevBankName,String(600),N,"String(600)
+非必填，对应直连bankName字段"
+,,协议号,,dtlExtend3,String(23),N,"非必填
+对应直连protocolNo字段"
+建设银行（CCB-N）,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(100),Y,
+,摘要,,summary,,String(200),N,
+,用途编号,,bankExtend1,,String(256),Y,
+,代发编号,,bankExtend2,,String(256),Y,
+,代发项目名称,,bankExtend3,,String(256),N,"非必填，为空时系统自动根据参数配置的代发项目编号匹配名称；
+若参数为空，则以传值为准，否则以参数配置值为准。",2023-8-25更新
+,,是否跨行,,dtlBankFlag,String(1),Y,只支持同行，固定传N   20230608版本上线支持跨行，N-同行，Y-跨行,2023-05-26更新，0608上线优化
+,,收方开户行,,dtlRevBankName,String(120),N,,2023-05-29更新，0608上线优化
+,,联行号,,dtlCnapsCode,String(30),N,行号和行名可空，具体是否必须传值，取决于建行给客户的代发模板
+,,明细用途,,dtlPurpose,String(200),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收方开户行名称,,dtlRevBankName,String(120),N,
+中国银行（BOC-A）,摘要,,summary,,String(200),N,
+,用途,,purpose,,String(200),Y,用途,913修改为Y
+,代发信息,,bankExtend1,,String（2）,Y,中行代发信息，枚举值见附录【中国银行代发备注枚举(summary)】。
+,,联行号,,dtlCnapsCode,String(30),N,非必填
+,,是否跨行,,dtlBankFlag,String(1),Y,
+,,明细用途,,dtlPurpose,String(200),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账号银行号|地区码,,dtlRevBankArea,String(2),N,"见中国银行收款省标识枚举
+收款省行标识（非必填）",20230609更新
+,,联行号,,dtlCnapsCode,String(30),N,跨行和非跨行均为非必填
+,,收款开户行,,dtlRevBankName,String（70）,N,"收款行名称
+建议写到支行名称"
+,,证件类型,,dtlExtend1,String（2）,N,"01 	居民身份证
+02 	临时身份证
+03 	护照
+04 	户口簿
+05 	军人身份证
+06 	武装警察身份证
+07 	港澳台居民往来内地通行证
+08 	外交人员身份证
+09 	外国人永久居留身份证
+10 	边民出入境通行证
+11 	对私其它
+21 	企业法人营业执照
+22 	企业营业执照
+30 	驻华机构登记证
+31 	个体工商户营业执照
+33 	组织机构代码证
+47 	港澳居民来往内地通行证（中国香港）
+48 	港澳居民来往内地通行证（中国澳门）
+49 	台湾居民来往大陆通行证（中国台湾）
+64 	中国因私护照
+66 	外国护照
+96 	港澳居民居住证(香港)
+97 	港澳居民居住证(澳门)
+98	台湾居民居住证",20231229维护
+,,证件号码,,dtlExtend2,String（32）,N,,20231229维护
+中国工商银行（ICB-A）,付款账号,,payAccount,,String(34),Y,
+,该笔支付用途,,purpose,,String(200),N,
+,加急标志,,urgentTag,,String(1),Y,必填，0-普通（小额），1-加急（大额），2-特急（超网）
+,代发类型,,bankExtend2,,String(10),N,"代发类型
+0-代发；PAYPERCOL-代发汇总记账
+非必填，默认走0-代发"
+,业务种类,,bankExtend3,,String(3),N,当代发类型为PAYPERCOL-代发汇总记账，业务种类必填
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(30),N,同行跨行均选填
+,,用途,,dtlPurpose,String(20),Y,"必填，传工行要求的固定枚举值，
+见枚举附录《工商A版代发用途》",20231009更新枚举值
+,,摘要,,dtlRemark,String(20),N,
+,,收款账号银行号/地区,,dtlRevBankArea,String（30）,N,收方城市
+,,收款账号,,dtlRevAccount,String(34),Y,
+,,收款开户行,,dtlRevBankName,String(60),N,跨行必填，需要具体到行名
+,,收方开户地,,dtlRevBankCity,String(120),N,跨行必填，例如：深圳市,5.28增加备注，跨行必填
+,,记账处理方式,,dtlExtend6,String(1),N,"记账处理方式
+1-加急；2-普通；3-跨行快汇
+当代发类型为PAYPERCOL-代发汇总记账，记账处理方式必填"
+中国工商银行（ICB-M）,付款账号,,payAccount,,String(34),Y,
+,该笔支付用途,,purpose,,String(200),N,非必填
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(30),N,同行可不传联行号，跨行必传
+,,明细用途,,dtlPurpose,String(20),Y,
+,,明细摘要,,dtlRemark,String(100),N,
+,,加急标志,,dtlExtend1,String(1),N,0-普通、1-加急、2-特急
+,,收款账号,,dtlRevAccount,String(34),Y,
+,,收款开户行,,dtlRevBankName,String(30),N,需具体到行名，例如：招商银行深圳蛇口支行
+交通银行（BCM-N）,币种,,currency,,String(2),Y,仅支持人民币
+,该笔支付用途,,purpose,,String(60),N,非必填
+,协议号,,bankExtend5,,String(10),N,协议号不需要传，在通用参数管理——“协议号_交通银行_代发”参数中维护
+,代发信息,,bankExtend8,,String(1),Y,"代发信息
+枚举见附录枚举Sheet-交行代发信息"
+,代发类型,,bankExtend2,,String(8),N,"代发类型
+0-对私代发；330012-混合代发；330003-代发
+非必填，默认走对私代发"
+,,是否跨行,,dtlBankFlag,String(1),N,Y：跨行、N：同行，不传默认为同行
+,,明细用途,,dtlPurpose,String(200),N,
+,,收款账号,,dtlRevAccount,String(35),Y,仅支持对私账号
+,,联行号,,dtlCnapsCode,String(30),N,
+,,摘要,,dtlRemark,String(500),N,
+,,卡折标志,,dtlExtend1,String(1),N,"卡折标志
+0-卡；1-折；3-其他卡
+当代发类型为330003-代发时，卡折标志必填"
+红塔银行（HTB-A）,银行备用字段,,bankExtend2,,String(256),N,"映射类型：mappingType   String(3)
+517：代发其它
+518：代发工资"
+,,联行号,,dtlCnapsCode,String(30),N,同行时，可不传，跨行必传
+,,明细用途,,dtlPurpose,String(128),Y,"String(200)
+必填"
+,,收款开户行,,dtlRevBankName,String(200),N,"String(256)
+跨行必传"
+,,备用字段,,dtlExtend2,String(256),Y,收款方对公对私标志，必填
+浙商银行(CZB-A),币种,,currency,,String(2),Y,只支持人民币
+,付方账户名称,,payAccountName,,String（70）,Y,必填
+,该笔支付用途,,purpose,,String（150）,N,非必填
+,银行备用字段,,bankExtend2,,String(256),N,"代发种类：
+1231-代发
+DFG0-其它
+DFG1-工资
+DFG2-津补贴
+DFG5-保险
+DFG6-搭伙费
+DFG7-过节费
+DFG8-奖金
+DFG9-补贴
+DFGA-高温费
+DFGB-取暖费
+DFGC-劳务费"
+,,是否跨行,,dtlBankFlag,String(1),Y,必填，仅支持同行
+,,联行号,,dtlCnapsCode,String(30),N,非必填
+,,明细用途,,dtlPurpose,Stirng（23）,Y,必填
+,,明细摘要,,dtlRemark,String（200）,N,
+,,收款账户名称,,dtlRevName,String（70）,Y,必填
+富滇银行（FDB-A）,币种,,currency,,String(2),Y,只支持人民币
+,该笔支付用途,,purpose,,String(60),Y,必填
+,该笔支付备注,,summary,,String(60),N,非必填
+,,是否跨行,,dtlBankFlag,String(1),N,必填
+,,联行号,,dtlCnapsCode,String(30),N,同行时，可不传，跨行必传
+,,明细用途,,dtlPurpose,String(65),N,非必填
+,,明细摘要,,dtlRemark,String（200）,N,
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String（70）,N,非必填
+湖南银行（XJB-A）,该笔支付用途,,purpose,,String(60),Y,必填
+,,是否跨行,,dtlBankFlag,String(1),Y,必填
+,,联行号,,dtlCnapsCode,String(14),N,跨行必填
+,,明细用途,,dtlPurpose,String(60),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款开户行,,dtlRevBankName,String(60),N,跨行必填
+,,收款账户名称,,dtlRevName,String(60),Y,必填
+长沙农商行(CRC-A),币种,,currency,,String(2),Y,人民币:10 ;澳门元:19 ;港币:21 ;马来西亚林吉特:22 ;新西兰元:24 ;澳元:29 ;美元:32 ;欧元:35 ;加拿大元:39 ;英镑:43 ;日元:65 ;新加坡元:69 ;挪威克朗:83 ;丹麦克朗:85 ;瑞士法朗:87 ;瑞典克朗:88
+,该笔支付用途,,purpose,,String(60),Y,必填
+,,是否跨行,,dtlBankFlag,String(1),Y,必填
+,,联行号,,dtlCnapsCode,String(30),N,跨行必填
+,,明细用途,,dtlPurpose,String(60),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款开户行,,dtlRevBankName,String(140),N,跨行必填
+,,收款账户名称,,dtlRevName,String(128),Y,必填
+,,备用字段,,dtlExtend1,String(256),N,加急标志
+,,备用字段,,dtlExtend2,String(256),Y,"同城标志
+必填"
+华润银行（CRB-N）,币种,,currency,,String(2),Y,人民币:10 ;澳门元:19 ;港币:21 ;澳元:29 ;美元:32 ;欧元:35 ;英镑:43 ;日元:65
+,付款账号,,payAccount,,String(35),Y,"代发其它：String(32)
+代发薪资：String(30)"
+,该笔支付用途,,purpose,,String(200),N,非必填
+,,联行号,,dtlCnapsCode,String(12),N,跨行必填
+,,明细用途,,dtlPurpose,String(60),N,"代发其它：非必填
+代发薪资：必填"
+,,明细摘要,,dtlRemark,String(500),N,"代发其它：String(60) 非必填
+代发薪资：String(200)非必填"
+,,收款账号,,dtlRevAccount,String(32),Y,String(32)
+,,收款开户行,,dtlRevBankName,String(120),N,"String(120)
+必填"
+,,收款账户名称,,dtlRevName,String(120),N,"String(120)
+必填"
+重庆三峡银行（CTB-A）,币种,,currency,,String(2),Y,仅支持人民币
+,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(160),N,非必填
+,,联行号,,dtlCnapsCode,String(30),N,"String(30)
+跨行必填"
+,,明细用途,,dtlPurpose,String(128),N,"String(140)
+必填"
+,,收款账号,,dtlRevAccount,String(35),Y,String(32)
+,,收款账户名称,,dtlRevName,String(200),N,"String(60)
+必填"
+中信银行（CCT-A）,付款账号,,payAccount,,String(19),Y,
+,该笔支付用途,,purpose,,String(200),N,"非必填，当 bankExtend5 （代发类型）为：
+201时：String(102)
+203时：String(102
+204时：String(60)"
+,该笔支付备注,,summary,,String(200),N,"非必填，当 bankExtend5 （代发类型）为：
+201时：String(60)
+203时：String(200)
+204时：String(200)"
+,代发类型,,bankExtend5,,String(3),Y,"长度：String(3),代发类型
+201 同行代发其他
+203 代发工资 
+204 代发其他"
+,,是否跨行,,dtlBankFlag,String(1),N,"当 bankExtend5 （代发类型）为：
+201时：N-同行
+203时：Y-跨行、N-同行
+204时：Y-跨行、N-同行"
+,,明细用途,,dtlPurpose,String(128),N,"当 bankExtend5 （代发类型）为：
+201时：String(102)非必填
+203时：String(102)非必填
+204时：String(64)必填"
+,,明细摘要,,dtlRemark,String(200),N,String(200)
+,,收款账号,,dtlRevAccount,String(19),Y,String(19)
+,,收款账户名称,,dtlRevName,String(200),Y,"当 bankExtend5 （代发类型）为：
+201时：String(122)必填
+203时：String(42)必填
+204时：String(122)必填"
+兴业银行（CIB-N）,币种,,currency,,String(2),Y,"代发其他：仅支持人民币
+代发工资：默认人民币"
+,付款账号,,payAccount,,String(35),Y,String(32)
+,付方账户名称,,payAccountName,,String(128),Y,"""201""映射接口时：String(128)
+""203""映射接口时：String(128)
+""204""映射接口时：String(50) ,汉字占两位
+可根据系统维护的付款账号信息自动带出账户名称，可不传此字段"
+,该笔支付用途,,purpose,,String(200),Y,"代发其他：String(30)
+最少3位
+代发工资：String(30)"
+,该笔支付备注,,summary,,String(60),N,"""201""映射接口时：String(60，必填)
+""203""映射接口时：String(50，非必填)
+""204""映射接口时：String(50，非必填)，中文算2位"
+,代发类型,,bankExtend5,,String(3),Y,"字段说明：
+String(3)
+代发类型
+必填
+201:代发其他 203:同行代发工资、204-新代发工资"
+,代发信息,,bankExtend8,,String(1000),N,"字段说明：
+String(3)
+代发信息
+同行代发工资、新代发工资必传：006-工资，022-奖金，047-福利，008-水费，007-电费，813-高温费，080-报刊费，048-费用报销，605保险理赔，747-住房公积金,047-福利， 826-补偿金， a26-业务服务费， a27-经营所得，代发"
+,,是否跨行,,dtlBankFlag,String(1),Y,"""201""、""204""映射接口时：必填
+""203""映射接口时：必填，只支持同行"
+,,联行号,,dtlCnapsCode,String(30),N,
+,,明细用途,,dtlPurpose,String(128),N,"String(60)
+非必填"
+,,明细摘要,,dtlRemark,String(500),N,"""201""映射接口时：String(50，非必填)
+""203""、“204”映射接口时：String(200，非必填)"
+,,收款账号,,dtlRevAccount,String(35),Y,"""201""、“204”映射接口时：String(32)
+""203""映射接口时：String(18)"
+,,收款开户地,,dtlRevBankCity,String(60),N,"String(30)
+代发其他时同城不用传，异地建议传，其他代发类型不传"
+,,收款开户行,,dtlRevBankName,String(200),N,"String(60)
+代发其他时跨行必传，同行代发工资不传"
+,,收款账户名称,,dtlRevName,String(200),N,"""201""、""204""映射接口时：String(60)
+""203""映射接口时：String(20)"
+,,备用字段,,dtlExtend1,String(256),N,"String(1)
+""201""映射接口时：必填（0：同城 1：异地）
+""203""、""204""映射接口时：不输入"
+兴业银行（CIB-M）,币种,,currency,,String(2),Y,默认人民币
+,付款账号,,payAccount,,String(35),Y,String(32)
+,该笔支付用途,,purpose,,String(200),Y,"代发其他：String(30)
+最少3位
+代发工资：String(30)"
+,该笔支付备注,,summary,,String(200),N,"""201""映射接口时：String(60，必填)
+""203""映射接口时：String(50，非必填)"
+,代发类型,,bankExtend5,,String(256),Y,"字段说明：
+String(3)
+分支路由
+必填
+""201""：代发其它
+“203”：同行代发工资"
+,代发信息,,bankExtend8,,String(1000),N,"字段说明：
+String(3)
+代发信息
+""203""映射接口时必填：
+工资:006 ;电费:007 ;水费:008 ;奖金:022 ;福利:047 ;费用报销:048 ;报刊费:080 ;保险理赔:605 ;住房公积金:747 ;高温费:813 ;补偿金:826 ;业务服务费:a26 ;经营所得:a27"
+,,是否跨行,,dtlBankFlag,String(1),Y,"""201""映射接口时：必填
+""203""映射接口时：必填，只支持同行"
+,,联行号,,dtlCnapsCode,String(30),N,"""201""映射接口时：String(14，非必填)
+""203""映射接口时：String(30，非必填)"
+,,明细用途,,dtlPurpose,String(128),N,"非必填
+String(60)"
+,,明细摘要,,dtlRemark,String(500),N,"""201""映射接口时：String(50，非必填)
+""203""映射接口时：String(200，非必填)"
+,,收款账号,,dtlRevAccount,String(35),Y,"""201""映射接口时：String(32)
+""203""映射接口时：String(18)"
+,,收款开户地,,dtlRevBankCity,String(60),N,"String(30)
+同城可不传，异地建议传入，否则可能不能正常转账
+""201""映射接口时，收款人城市
+""203""映射接口时：不输入"
+,,收款开户行,,dtlRevBankName,String(200),N,"String(60)
+""201""映射接口时，跨行时必填
+""203""映射接口时：不输入"
+,,收款账户名称,,dtlRevName,String(200),N,"""201""映射接口时：String(60)
+""203""映射接口时：String(20)"
+,,备用字段,,dtlExtend1,String(256),N,"String(1)
+""201""映射接口时：必填（0：同城 1：异地）
+""203""映射接口时：不输入"
+鄞州银行（YZA-N）,币种,,currency,,String(2),Y,默认人民币
+,付款账号,,payAccount,,String(35),Y,String(22)
+,该笔支付用途,,purpose,,String(200),N,非必填
+,,明细用途,,dtlPurpose,String(120),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账号,,dtlRevAccount,String(22),Y,
+,,收款账户名称,,dtlRevName,String(128),Y,
+山东农信（SDR-A）,币种,,currency,,String(2),Y,"仅支持以下币种：人民币:10 ;记帐瑞士法朗:11 ;韩国圆:17 ;
+港币:21 ;马来西亚林吉特:22 ;
+俄罗斯卢布:27 ;澳元:29 ;泰国铢:30 ;
+美元:32 ;欧元:35 ;加拿大元:39 ;英镑:43 ;
+日元:65"
+,付款账号,,payAccount,,String(28),Y,
+,该笔支付用途,,purpose,,String(200),N,
+,该笔支付备注,,summary,,String(200),N,非必填
+,银行备用字段,,bankExtend5,,String(256),Y,"代发类型 String(3) 必填
+201:同行代发其他
+203:同行代发工资"
+,,是否跨行,,dtlBankFlag,String(1),N,非必填，只支持同行
+,,明细用途,,dtlPurpose,String(128),N,"当代发类型是201-同行代发其他时，String(40),必填，一个汉字占两位；
+当代发类型是203-同行代发工资时，String(60),非必填，一个汉字占三位；"
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(28),Y,
+,,收款账户名称,,dtlRevName,String(60),Y,
+,,明细序号,,dtlSeqNum,int,Y,明细数至少为2
+广东南海农村商业银（NHB-A）,付款账号,,payAccount,,String(22),Y,
+,该笔支付用途,,purpose,,String(200),N,非必填
+,银行备用字段,,bankExtend8,,String(100),Y,代发信息、必填
+,,是否跨行,,dtlBankFlag,String(1),N,非必填，只支持同行
+,,联行号,,dtlCnapsCode,String(30),,同行时，可不传，跨行时必传
+,,明细用途,,dtlPurpose,String(200),,String(200)
+,,明细摘要,,dtlRemark,String(200),,String(200)
+,,收款账号,,dtlRevAccount,String(35),,String(35)
+,,收款账户名称,,dtlRevName,String(128),Y,必填
+平安银行（SDB-M）,付款账号,,payAccount,,String(20),Y,
+,该笔支付用途,,purpose,,String(200),N,非必填
+,银行备用字段,,bankExtend5,,String(5),Y,"费项代码
+客户在银行签约代发代扣后银行通过的费项代码"
+,银行备用字段,,bankExtend8,,String(50),Y,"代发信息
+委托单位协议号，协议号，每个代收付协议唯一(一个账户可用签约多个协议，这样协议号和费项代码就不是固定的)"
+,,联行号,,dtlCnapsCode,String (12),N,同行时，可不传，跨行时必传
+,,是否跨行,,dtlBankFlag,String(1),Y,Y-跨行、N-同行
+,,明细用途,,dtlPurpose,String(30),N,
+,,明细摘要,,dtlRemark,String(200),N,摘要长度最长200
+,,收款账号,,dtlRevAccount,String(30),Y,
+,,收款开户行,,dtlRevBankName,String(30),N,跨行时必填(若能送具体行名称可具体送，不能具体到行名称送总行即可)，例如：招商银行深圳蛇口支行，或者直接送招商银行
+,,收款账户名称,,dtlRevName,String(30),Y,
+平安银行（SDB-N）,币种,,currency,,String(2),,仅支持人民币
+,付款账号,,payAccount,,String(20),,
+,该笔支付用途,,purpose,,String(200),N,
+,银行备用字段,,bankExtend5,,String(256),Y,费项代码
+,银行备用字段,,bankExtend8,,String(50),Y,委托单位协议号
+,,联行号,,dtlCnapsCode,String(12),,
+,,明细用途,,dtlPurpose,String(30),,
+,,收款账号,,dtlRevAccount,String(30),,
+,,收款开户行,,dtlRevBankName,String(30),N,跨行必输
+,,收款账户名称,,dtlRevName,String(30),Y,
+广发银行（CGB-M）,付款账号,,payAccount,,String(20),Y,
+,该笔支付用途,,purpose,,String(100),N,
+,该笔支付备注,,summary,,String(100),N,
+,银行备用字段,,bankExtend2,,String(1),N,"交易类型
+1-费用报销
+2-其他代付
+3-代发工资
+4-慧支付
+5-代付理赔"
+,,联行号,,dtlCnapsCode,String(30),N,
+,,是否跨行,,dtlBankFlag,String(1),Y,,必填
+,,明细用途,,dtlPurpose,String(50),N,
+,,明细摘要,,dtlRemark,String(5000),N,
+,,收款账号,,dtlRevAccount,String(20),Y,
+,,收款开户行,,dtlRevBankName,String(62),N,同行时，可不填，跨行时公对公必填。填具体行名，例如招商银行深圳蛇口支行。中文占两位
+,,收款账户名称,,dtlRevName,String(80),Y,
+广发银行（CGB－A）,付款账号,,payAccount,,String(20),Y,String(20)
+,该笔支付用途,,purpose,,String(100),N,String(100)
+,该笔支付备注,,summary,,String(100),N,String(100)
+,银行备用字段,,bankExtend2,,String(1),N,"交易类型
+1-费用报销
+2-其他代付
+3-代发工资
+4-慧支付
+5-代付理赔"
+,,联行号,,dtlCnapsCode,String(30),N,String(30)
+,,是否跨行,,dtlBankFlag,String(1),Y,,必填
+,,明细用途,,dtlPurpose,String(50),N,String(50)
+,,明细摘要,,dtlRemark,String(50),N,String(50)
+,,收款账号,,dtlRevAccount,String(20),Y,String(20)
+,,收款开户行,,dtlRevBankName,String(62),N,跨行时对公必填。填具体行名，例如招商银行深圳蛇口支行。中文占两位
+,,收款账户名称,,dtlRevName,String(80),Y,
+广发银行（CGB－T）,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,,N,"公转私必填,对公无需填写;11差旅费,12债券、期货、信托等投资的本金和收益,13个人债权或产权转让收益,14个人贷款转存,15证券交易结算资金和期货交易保证金,16继承、赠与款项,17保险理赔、保费退还等款项,18纳税退还,19农、副、矿产品销售收入,20其他合法款项"
+,该笔支付备注,,summary,,String(164),N,
+,公私标志,,personalFlag,String(1),Y,1-对私，0-对公
+,加急标志,,urgentTag,String(1),N,2-超网；4-大小额；本行转账传空，他行转账不输时将根据客户签约或银行默认规则进行判断.
+,银行备用字段,,bankExtend1,,String(64),Y,附言，必填，String(64)
+,,联行号,,dtlCnapsCode,String(30),N,
+,,是否跨行,,dtlBankFlag,String(1),Y,,必填
+,,明细用途,,dtlPurpose,String(50),N,
+,,明细摘要,,dtlRemark,String(50),N,
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款开户行,,dtlRevBankName,,N,跨行转账，收方联行号和收方开户行名称不能同时为空
+,,收款账户名称,,dtlRevName,String(80),Y,
+徽商银行（HSB-A）,币种,,currency,,String(2),Y,人民币:10;港元:21;美元：32;欧元：35；日元：65；
+,该笔支付用途,,purpose,,String(60),Y,
+,该笔支付备注,,summary,,"String(60)
+必填",Y,
+,代发挂号,,bankExtend2,,String(8),Y,"必填
+代发挂号:11020089 ;代发车贴:11020098 ;代发餐补:11020110 ;代发加班:11020155 ;代发劳其他:11020172 ;代发奖金:11020220 ;代发劳报销:11020221 ;代发工资:11020222 ;代发补助:11020264 ;代发劳务费:11020276"
+,,是否跨行,,dtlBankFlag,String(1),Y,"只支持同行转账
+N：同行"
+,,联行号,,dtlCnapsCode,String(30),N,
+,,明细用途,,dtlPurpose,String(70),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(70),Y,
+华夏银行（HXB-N）,付款账号,,payAccount,,String(22),Y,
+,该笔支付用途,,purpose,,String(12),Y,
+,同城标志,,cityFlag,,String(1),N,"xhj3008同行代发时必输
+0:行内同城 1:行内异地"
+,银行备用字段,,bankExtend2,,String(7),Y,"映射类型：mappingType String(7)
+xhj3001：代发工资
+xhj3008：同行代发
+xhj2001：跨行代发
+xhj8018：新代发工资"
+,,明细用途,,dtlPurpose,String(128),N,"xhj2001：String(60)
+xhj3001：String(24)
+xhj3008：String(24)"
+,,收款账号,,dtlRevAccount,String(35),Y,"xhj2001：String(35)
+xhj3001：String(16)
+xhj3008：String(16)"
+,,收款账户名称,,dtlRevName,String(200),Y,String(60)
+,,明细摘要,,dtlRemark,String(200),N,
+,,是否跨行,,dtlBankFlag,String(1),N,
+,,联行号,,dtlCnapsCode,String(30),N,跨行必填
+宁波银行（NBB-A）,付款账号,,payAccount,String(35),,Y,String（30）
+,该笔支付用途,,purpose,,String(12),Y,
+,,联行号,,dtlCnapsCode,String(30),Y,无论跨行，同行，必输入字段
+,,明细用途,,dtlPurpose,String（30）,Y,
+,,收款账号,,dtlRevAccount,String(24),Y,
+,,收款账户名称,,dtlRevName,String(64),Y,
+,,是否跨行,,dtlBankFlag,String(1),N,,0913更新为N
+甘肃银行（GSB-A）,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(200),Y,"资金:ap ;工资:aw ;租金:bl ;
+个人投资本金和收入:kd ;其他:kv ;
+工程款:kz ;
+报销款:lx ;个人账户退还:na ;
+职业年金:nb ;
+企业年金:nc ;丧葬费:nd ;
+运费:nw ;采购费:nx ;养老金:ny"
+,该笔支付备注,,summary,,String(30),Y,
+,,明细用途,,dtlPurpose,String(128),Y,"资金:ap ;工资:aw ;租金:bl ;
+个人投资本金和收入:kd ;其他:kv ;
+工程款:kz ;报销款:lx ;个人账户退还:na ;
+职业年金:nb ;企业年金:nc ;丧葬费:nd ;
+运费:nw ;采购费:nx ;养老金:ny"
+,,明细摘要,,dtlRemark,String(60),Y,
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(60),Y,
+,,备用字段,,dtlExtend3,String(200),Y,"开户行网点名称
+必填"
+,,是否跨行,,dtlBankFlag,String(1),Y,
+湖南三湘银行（SXB-A）,币种,,,currency,String(2),Y,只支持人民币
+,该笔支付用途,,,purpose,String(60),Y,"必填,最多30个汉字"
+,该笔支付备注,,,summary,String(100),N,非必填
+,,是否跨行,,dtlBankFlag,String(1),N,只支持同行N
+,,联行号,,dtlCnapsCode,String(30),N,
+,,明细用途,,dtlPurpose,String(100),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账户名称,,dtlRevName,String(35),Y,必填
+福建海峡银行（FHB-N）,付款账号,,payAccount,,String(30),Y,
+,该笔支付用途,,purpose,,String(8),N,"非必填
+String(8)"
+,银行备用字段,,bankExtend2,,String(6),Y,"代发编号，
+必填，
+String(6)"
+,,是否跨行,,dtlBankFlag,String(1),N,只支持同行N
+,,明细用途,,dtlPurpose,String(8),N,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账号,,dtlRevAccount,String(20),Y,
+,,收款账户名称,,dtlRevName,String(20),Y,
+云南农村信用社（YNR-A）,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(40),Y,不能输入半角英文符号，否则银行会报错，例如：./_-
+,,是否跨行,,dtlBankFlag,String(1),N,只支持同行N
+,,明细用途,,dtlPurpose,String(54),N,不能输入半角英文符号，否则银行会报错，例如：./_-
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(60),Y,
+广州银行（GZB-A）,该笔支付用途,,purpose,,String(200),Y,
+,,联行号,,dtlCnapsCode,String(30),N,跨行必填
+,,明细用途,,dtlPurpose,String(200),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账户名称,,dtlRevName,String(128),Y,必填
+红塔银行（HTB-N）,该笔支付用途,,purpose,,String(200),Y,默认人民币
+,银行备用字段,,bankExtend5,,String(3),Y,"代发类型 String(3) 必填
+513:代发其他
+516:代发工资"
+,,是否跨行,,dtlBankFlag,String(1),N,"代发类型为代发其他时，必填；
+代发类型为代发工资时，非必填，且只支持同行"
+,,联行号,,dtlCnapsCode,String(30),N,"代发类型为代发其他时，跨行必填；
+代发类型为代发工资时，非必填"
+,,明细用途,,dtlPurpose,String(200),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款开户行,,dtlRevBankName,String(256),N,"代发类型为代发其他时，跨行必填，String(256)；
+代发类型为代发工资时，不传"
+,,收款账户名称,,dtlRevName,String(128),Y,必填
+,,备用字段,,dtlExtend2,String(256),Y,公私标志，必填
+苏州银行（BSZ-N）,币种,,currency,,String(2),Y,人民币-10
+,该笔支付用途,,purpose,,String(200),N,一个汉字占三位，不支持特殊字符
+,该笔支付备注,,summary,,String(200),N,一个汉字占三位，不支持特殊字符
+,银行备用字段,,bankExtend8,,String(1000),Y,代发信息1：工资代发；2：费用报销
+,,是否跨行,,dtlBankFlag,String(1),N,同行:N
+,,联行号,,dtlCnapsCode,String(30),N,同行时，可不传，跨行时必传
+,,明细用途,,dtlPurpose,String(200),N,一个汉字占三位，不支持特殊字符
+,,明细摘要,,dtlRemark,String(200),N,一个汉字占三位，不支持特殊字符
+,,收款账户名称,,dtlRevName,String(128),Y,"必填
+一个汉字占三位，不支持特殊字符"
+贵州银行（GZA-M）,币种,,currency,,String(2),Y,币种：人民币
+,付款账号,,payAccount,,String(19),Y,
+,该笔支付用途,,purpose,,String(60),N,非必填不支持|字符
+,银行备用字段,,bankExtend2,,String(256),N,代发工资:10011 ;农民工代发工资:10012 ;仅限消费贷发（工会）:10013 ;平台批量代发:10014 ;社保代发:10015
+,银行备用字段,,bankExtend5,,String(20),Y,协议号String(20)必填
+,,是否跨行,,dtlBankFlag,String(1),N,仅支持同行代发
+,,联行号,,dtlCnapsCode,String(30),N,非必填
+,,明细用途,,dtlPurpose,String(60),N,非必填不支持|字符
+,,明细摘要,,dtlRemark,String(200),N,String(200)非必填
+,,收款账号,,dtlRevAccount,String(19),Y,String(19)
+,,收款账户名称,,dtlRevName,String(122),Y,String(122)必填
+,,备用字段,,dtlExtend2,String(256),N,收款方对公对私标志，非必填，0对公 1对私
+河北银行A版（HBB-A）,币种,,currency,,String(2),Y,默认人民币：10
+,付款账号,,payAccount,,String(30),Y,
+,该笔支付用途,,purpose,,String(30),N,
+,,是否跨行,,dtlBankFlag,String(1),N,非必填，只支持同行
+,,明细用途,,dtlPurpose,String(30),N,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账号,,dtlRevAccount,String(30),N,
+,,收款账户名称,,dtlRevName,String(60),Y,必填
+稠州商业银行U版（CZC-U）,币种,,currency,,String(2),Y,默认人民币(10)
+,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(32),N,非必填
+,该笔支付备注,,summary,,String(200),N,非必填
+,,是否跨行,,dtlBankFlag,String(1),N,非必填，只支持同行
+,,联行号,,dtlCnapsCode,String(30),N,同行时，可不传，跨行时必传
+,,明细用途,,dtlPurpose,String(200),N,非必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(32),Y,必填
+,,收款账户名称,,dtlRevName,String(60),Y,必填
+北京银行N版（BBJ-N）,付款账号,,payAccount,,String(23),Y,
+,该笔支付用途,,purpose,,String(200),N,"代发类型为201、203：
+String（2）；
+代发类型为205：
+String（200）"
+,该笔支付备注,,summary,,String（16）,N,中文2位
+,银行备用字段,,bankExtend2,,String(3),Y,"代发类型
+
+必填
+201行内代发
+203代发工资
+205行外代发"
+,银行备用字段,,bankExtend3,,String(8),N,"单位代理编号
+代发类型为201、203时必填"
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行 必填
+,,联行号,,dtlCnapsCode,String(30),N,同行时，可不传，跨行时必传
+,,明细用途,,dtlPurpose,String(200),Y,必填
+,,明细摘要,,dtlRemark,String(500),N,非必填
+,,收款账号,,dtlRevAccount,String(35),Y,"代发类型为201、203：
+String（16）；
+代发类型为205：
+String（19）；"
+,,收款开户行,,dtlRevBankName,String(60),Y,代发类型为205必填
+,,收款账户名称,,dtlRevName,String（16）,N,
+,,备用字段,,dtlExtend1,String(1),Y,"收款人证件类型
+身份证:1 ;户口薄:2 ;护照:3 ;军人证:4 ;港澳台居民身份证:5 ;武警身份证:6 ;边民出入境通行证:7"
+,,备用字段,,dtlExtend3,String（20）,Y,对账码/证件号
+昆山农商行N版（KRC-N）,币种,,currency,,String(2),Y,只支持人民币
+,付款账号,,payAccount,,String(35),Y,
+,该笔支付用途,,purpose,,String(60),N,一个汉字占两位
+,该笔支付备注,,summary,,String(60),N,一个汉字占两位
+,,是否跨行,,dtlBankFlag,String(1),N,只支持同行
+,,明细用途,,dtlPurpose,String(16),Y,"必填
+一个汉字占两位"
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(32),N,
+,,收款账户名称,,dtlRevName,String(70),Y,必填
+常熟农商行N版（CSB-N）,币种,,currency,,String(2),Y,只支持人民币
+,付款账号,,payAccount,,String(30),Y,
+,,是否跨行,,dtlBankFlag,String(1),Y,"Y：跨行、N：同行 
+必填"
+,,联行号,,dtlCnapsCode,String(12),N,
+,,明细用途,,dtlPurpose,String(24),N,
+,,收款账号,,dtlRevAccount,String(30),N,
+,,收款开户行,,dtlRevBankName,String(100),Y,必填
+,,收款账户名称,,dtlRevName,String(100),Y,必填
+杭州银行（HZB-N）,付款账号,,payAccount,,String(30),Y,String(30)
+,该笔支付用途,,purpose,,String(100),Y,"String(100) 必填
+代发信息传值不同，枚举值不同
+代发信息为1-代发工资时，用途枚举： 劳务费、工资、绩效、奖金、差旅费、补贴、津贴、月度奖、季度奖、年终奖
+代发信息为2-股权红利时，用途枚举： 股金分红、基金分红
+代发信息为3-其他时，用途枚举： 杭州见习、报销"
+,银行备用字段,,bankExtend2,,String(1),Y,"代发信息 必填
+代发工资:1 ;
+股权红利:2 ;
+代发其他:3；","=DISPIMG(""ID_B9F968ADA9E245FF833EC2160CB31708"",1)"
+,,是否跨行,,dtlBankFlag,String(1),Y,必填
+,,联行号,,dtlCnapsCode,String(15),N,跨行必传
+,,明细用途,,dtlPurpose,String(100),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(30),Y,
+,,收款账户名称,,dtlRevName,String(50),Y,必填
+上海银行（BSH-N）,银行备用字段,,bankExtend2,String(8),,Y,代发编号  必填
+,,是否跨行,,dtlBankFlag,String(1),Y,必填
+,,联行号,,dtlCnapsCode,String(14),Y,"必填
+为325290000012时代表该明细为行内代发明细"
+,,明细用途,,dtlPurpose,String(40),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(20),Y,必填
+福建农信（FJN-N）,币种,,currency,,String(2),Y,只支持人民币
+,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(200),Y,仅支持中文，字母，数字 中文符号
+,,是否跨行,,dtlBankFlag,String(1),Y,"只支持同行 
+必填"
+,,联行号,,dtlCnapsCode,String(12),N,
+,,明细用途,,dtlPurpose,String(20),Y,必填
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(5),Y,必填
+山东城商行联盟（SDA-N）,币种,,currency,,String(2),Y,只支持人民币
+,付款账号,,payAccount,,String(28),Y,
+,付方账户名称,,payAccountName,,String(60),Y,
+,代发月份,,bankExtend1,,String(7),Y,传值示例：2024-02
+,,是否跨行,,dtlBankFlag,String(1),Y,只支持同行
+,,联行号,,dtlCnapsCode,String(30),N,跨行必传
+,,明细用途,,dtlPurpose,String(75),Y,必填
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(30),Y,必填
+上海银行(BSH-N),银行备用字段,,bankExtend2,,String(8),Y,代发编号   必填
+,,是否跨行,,dtlBankFlag,String(1),Y,必填
+,,联行号,,dtlCnapsCode,String(14),Y,"必填
+为325290000012时代表该明细为行内代发明细"
+,,明细用途,,dtlPurpose,String(40),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(20),Y,必填
+福建农信社（FJN-N）,币种,,currency,,String(2),Y,只支持人民币
+,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(200),N,非必填
+,,是否跨行,dtlBankFlag,,String(1),Y,"只支持同行 ,必填"
+,,联行号,dtlCnapsCode,,String(12),N,
+,,明细用途,dtlPurpose,,String(20),Y,必填
+,,收款账号,dtlRevAccount,,String(32),Y,
+,,收款账户名称,dtlRevName,,String(5),Y,必填
+长城华西银行（GWB-N）,币种,,currency,,String(2),Y,只支持人民币
+,付款账号,,payAccount,,String(32),Y,
+,该笔支付用途,,purpose,,String(200),N,非必填
+,,是否跨行,,dtlBankFlag,String(1),Y,只支持同行，必填
+,,明细用途,,dtlPurpose,String(60),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(62),Y,必填
+浙商银行（CZB-M）,付款账号,,payAccount,,String(32),Y,
+,,是否跨行,,dtlBankFlag,String(1),Y,必填
+,,联行号,,dtlCnapsCode,String(30),N,跨行必填
+,,明细用途,,dtlPurpose,String(50),Y,必填
+,,明细摘要,,dtlRemark,String(20),Y,必填
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevName,String(120),Y,必填
+澳门国际银行（LSB-N）,币种,,currency,,String(2),Y,只支持人民币
+,付款账号,,payAccount,,String(20),Y,
+,该笔支付用途,,purpose,,String(200),N,非必填
+,该笔支付备注,,summary,,String(200),N,非必填
+,,是否跨行,,dtlBankFlag,String(1),Y,只支持同行，必填
+,,联行号,,dtlCnapsCode,String(30),N,非必填
+,,明细用途,,dtlPurpose,String(200),N,非必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(35),Y,
+,,收款账户名称,,dtlRevName,String(64),Y,必填
+江西银行（JXB-A）,付款账号,,payAccount,,String(35),Y,String(35)
+,该笔支付用途,,purpose,,String(60) 必填,Y,String(60) 必填
+,该笔支付备注,,summary,,String(200)  非必填,N,非必填
+,,是否跨行,,dtlBankFlag,String(1),Y,必填
+,,联行号,,dtlCnapsCode,String(30),N,String(30)跨行时必传
+,,明细用途,,dtlPurpose,String(60),Y,String(60)必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(35),Y,String(35)
+,,收款开户行,,dtlRevBankName,String(60),N,跨行时必填
+,,收款账户名称,,dtlRevName,String(128),Y,String(128)必填
+,,备用字段,,dtlExtend1,String(1),N,"非必填
+普通（小额）:0 ;加急（大额）:1 ;特急（超网）:2"
+厦门国际银行（XIB-A）,付款账号,,payAccount,,String(35),Y,String(35)
+,该笔支付用途,,purpose,,String(200),Y,String(60) 必填
+,,是否跨行,,dtlBankFlag,String(1),Y,必填，只支持同行，N
+,,明细用途,,dtlPurpose,String(200),Y,必填
+,,明细摘要,,dtlRemark,String(200),N,非必填
+,,收款账号,,dtlRevAccount,String(35),Y,String(35)
+,,收款账户名称,,dtlRevName,String(128),Y,String(128)必填
+南京银行（NJB-U）,该笔支付用途,,purpose,,String(60),Y,
+,该笔支付备注,,summary,,String(120),N,
+,账簿号,,bankExtend1,,String(38),N,
+,账簿名,,bankExtend2,,String(70),N,
+,代发类型,,bankExtend5,,String(256),N,
+,,是否跨行,,dtlBankFlag,String(1),N,仅支持同行
+,,明细用途,,dtlPurpose,String(200),N,非必填，银行无此字段，仅CBS内使用
+,,明细摘要,,dtlRemark,String(200),N,非必填，中文2位，对应银行附言字段
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevBankName,String（70）,Y,
+,,卡折标志,,dtlExtend1,String（1）,N,0-卡；1-折
+兰州银行（LZB）,该笔支付用途,,purpose,,String(60),Y,
+,该笔支付备注,,summary,,String(60),Y,
+,代发信息,,bankExtend2,,String(1),Y,
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevBankName,String（70）,Y,
+,,是否跨行,,dtlBankFlag,String(1),Y,
+,,联行号,,dtlCnapsCode,String(30),N,
+,,明细用途,,dtlPurpose,String(70),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+中国邮政储蓄银行（PSB-U）,该笔支付用途,,purpose,,String(60),Y,
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevBankName,String（128）,Y,
+,,明细用途,,dtlPurpose,String(70),N,
+,,明细摘要,,dtlRemark,String(200),N,
+成都农商行（CDR-N）,该笔支付用途,,purpose,,String(200),Y,
+,代发月份,,bankExtend1,,String(7),Y,传值示例：2024-02
+,业务种类,,bankExtend2,,String(1),Y,0-代发工资，1-代发其他，传值示例：1
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevBankName,String（128）,Y,
+,,明细用途,,dtlPurpose,String(200),N,
+,,明细摘要,,dtlRemark,String(30),N,
+,,是否跨行,,dtlBankFlag,String(1),Y,必填，只支持同行，N
+成都银行（BCD-U）,该笔支付用途,,purpose,,String(200),N,中文算2位
+,收款账号,,dtlRevAccount,String(32),Y,
+,收款账户名称,,dtlRevBankName,String（128）,Y,
+,明细用途,,dtlPurpose,String(200),Y,
+,明细摘要,,dtlRemark,String(200),N,
+,,是否跨行,,dtlBankFlag,String(1),N,非必填
+江苏银行（BJS-A）,该笔支付用途,,purpose,,String(200),Y
+,代发信息,,bankExtend2,,String(4),Y,"传值示例：0008
+固定枚举列表：
+代发工资:0008 ;
+代发养老金:0009 ;
+银证转账:0010 ;
+代付综合收费:0022 ;
+代发福彩奖金:0027 ;
+代发医疗保险费:0032 ;
+费用报销:0043 ;
+代发住房补贴:0045 ;
+公积金上账:0046 ;
+住房维修基金收入:0048 ;
+冲正:0058 ;
+社保中心退保:0059"
+,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevBankName,String（128）,Y,
+,,明细用途,,dtlPurpose,String(200),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+,,是否跨行,,dtlBankFlag,String(1),N,只支持同行
+,,联行号,,dtlCnapsCode,String(15),N,非必填
+昆山农商行（KRC-A）,该笔支付用途,,purpose,,String(200),N,
+,付款账号,,payAccount,,String(32),Y,
+,代发附言,,bankExtend1,,String(256),N,代发附言
+,付款账簿编号,,bankExtend2,,String(32),N,付款账簿编号
+,摘要码,,bankExtend3,,String(8),N,摘要码
+,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevBankName,String（128）,Y,
+,,明细摘要,,dtlRemark,String(195),Y,实际长度其实应该是200，但是需要在代码里前面拼上序号，占了5位。故最大长度改为195
+,,收款人证件类型,,dtlExtend1,enum(3),Y,"收款人证件类型,必填 身份证:B01"
+,,收方证件号码,,dtlExtend2,String(18),Y,收方证件号码
+北京银行免前置版（M-免前置版）,付款账号,,payAccount,,String(23),Y,
+,付方账户名称,,payAccountName,,String(32),Y,
+,该笔支付用途,,purpose,,String(26),N,
+,付款账号,,payAccount,,String(23),Y,
+,该笔支付备注,,summary,,String(25),Y,摘要
+,银行备用字段,,bankExtend7,,String(35),N,代发实际付款账号
+,收款账号,,dtlRevAccount,String(19),Y,
+,,收款账户名称,,dtlRevBankName,String（16）,N,
+,,明细用途,,dtlPurpose,String(200),N,
+,,明细摘要,,dtlRemark,String(20),N,
+,,是否跨行,,dtlBankFlag,String(1),N,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(12),N,
+青岛银行（QDB-N）,付款账号,,payAccount,,String(30),Y,
+,付方账户名称,,payAccountName,,String(60),Y,
+,该笔支付用途,,purpose,,Enum(1),Y,"枚举值：
+1：代发工资  
+2：其他代发"
+,该笔支付备注,,summary,,String(40),N,一个中文占2位
+,,每笔明细的金额,,dtlAmount,"BigDemical(7,2)",Y,
+,,是否跨行,,dtlExtend1,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(30),N,同行可不传，跨行必传
+,,明细用途,,dtlPurpose,String(200),N,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账号,,dtlRevAccount,String(32),Y,
+,,收款账户名称,,dtlRevBankName,String(128）,N,
+,,备用字段,,dtlExtend2,String(60）,Y,明细备注，一个中文占3个字符
+,,备用字段,,dtlExtend3,String(12),N,明细手机号，跨行是必输，同行时非必输
+浙江农信社（ZJN）,付款账号,,payAccount,,String(30),Y,,
+,付方账户名称,,payAccountName,,String(60),Y,,
+,该笔支付用途,,purpose,,Enum（4）,Y,"用途，枚举值：
+9121-工资
+9122-奖金
+1214-养老金
+1304-股息
+2114-红利
+9198-冷饮费
+6101-报销
+1218-伙食费",
+,银行备用字段,,bankExtend2,,Enum（1）,Y,"代发信息，枚举值：
+代发：1
+代报销：2",
+,,收款账号,,dtlRevAccount,String(30),Y,,
+,,收款账户名称,,dtlRevBankName,String（60）,N,,
+,,明细用途,,dtlPurpose,String(200),Y,,
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行,
+,,联行号,,dtlCnapsCode,String(12),N,跨行必传，同行可不传,
+乌海银行A版（WHC-A）,付款账号,,payAccount,,String(32),Y,,
+,付方账户名称,,payAccountName,,String(60),Y,,
+,该笔支付用途,,purpose,,String(200),N,,
+,代发实际付款账号,,bankExtend7,,String(35),N,如企业使用的代发账号就是代发实际付款账号，则这里与代发账号保持一致即可，否则这里填写代发实际付款账号,
+,,收款账号,,dtlRevAccount,String(32),Y,,
+,,收款账户名称,,dtlRevBankName,String（128）,Y,,
+,,明细用途,,dtlPurpose,String(200),Y,,
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行,
+,,联行号,,dtlCnapsCode,String(30),N,跨行必传，同行可不传,
+,,明细摘要,,dtlRemark,String(200),N,,
+,,加急标志,,dtlExtend1,String(1),N,"普通（小额）:0 ;
+加急（大额）:1",
+,,是否发送短信,,dtlExtend2,String(1),N,发送短信:0 ;不发送短信:1,
+,,收方手机号,,dtlExtend3,String(32),N,,
+,,凭证号,,dtlExtend4,String(64),N,,
+渣打银行（SCB-A）,付款账号,,payAccount,,String(34),Y,,
+,付方账户名称,,payAccountName,,String(60),Y,,
+,该笔支付用途,,purpose,,String(140),Y,,
+,,收款账号,,dtlRevAccount,String(32),Y,,
+,,收款账户名称,,dtlRevBankName,String（128）,Y,,
+,,明细用途,,dtlPurpose,String(200),Y,必填，全部为英文最长140个字符，包含中文时，总长度不要超过70个字符,
+,,联行号,,dtlCnapsCode,String(30),Y,,
+"北京银行A版
+BBJ-A
+(代发)",付款账号,,payAccount,,String(23),Y,
+,付方账户名称,,payAccountName,,String(32),Y,
+,该笔支付用途,,purpose,,String(26),N,
+,该笔支付摘要,,summary,,String(25),Y,
+,代发月份,,bankExtend1,,String(3),N,"代发月份：1月
+2月
+3月
+4月
+5月
+6月
+7月
+8月
+9月
+10月
+11月
+12月"
+,代发信息,,bankExtend2,,String(1),Y,1-代发报销
+,代报销单位编号,,bankExtend3,,String(20),Y,
+,业务种类,,bankExtend8,,String(10),Y,
+,代发合约种类,,bankExtend9,,String(32),Y,
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(12),N,
+,,明细用途,,dtlPurpose,String(128),N,
+,,明细摘要,,dtlRemark,String(20),Y,
+,,收款账号,,dtlRevAccount,String(19),Y,
+,,收款账户名称,,dtlRevName,String(16),N,
+,,收款人证件类型,,dtlExtend1,enum（1）,N,身份证:1 ;户口薄:2 ;护照:3 ;军人证:4 ;港澳台居民身份证:5 ;武警身份证:6 ;边民出入境通行证:7
+,,收款人证件码,,dtlExtend3,String（20）,N,若收款人证件类型非空则当前字段需必填，若为空则非必填
+"北京银行A版
+BBJ-A
+(代发工资)",付款账号,,payAccount,,String(23),Y,
+,付方账户名称,,payAccountName,,String(128),Y,
+,该笔支付用途,,purpose,,String(40),Y,
+,该笔支付摘要,,summary,,String(20),Y,
+,代发月份,,bankExtend1,,String(3),N,"代发月份：1月
+2月
+3月
+4月
+5月
+6月
+7月
+8月
+9月
+10月
+11月
+12月"
+,代发信息,,bankExtend2,,String(1),Y,3-代发工资
+,协议编号,,bankExtend3,,String(36),Y,
+,代发合约种类,,bankExtend9,,String(20),Y,
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(30),N,
+,,明细用途,,dtlPurpose,String(128),N,
+,,收款账号,,dtlRevAccount,String(19),Y,
+,,收款账户名称,,dtlRevName,String(16),N,
+,,收款人证件类型,,dtlExtend1,enum（1）,N,身份证:1 ;户口薄:2 ;护照:3 ;军人证:4 ;港澳台居民身份证:5 ;武警身份证:6 ;边民出入境通行证:7
+,,收款人证件码,,dtlExtend3,String（20）,N,若收款人证件类型非空则当前字段需必填，若为空则非必填
+"张家港农商行
+ZRC-A",,,,,,,
+,,,,,,,
+,该笔支付用途,,purpose,,String(9),Y,最大长度为9字符串（9个汉字）
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,是否跨行,,dtlBankFlag,String(1),Y,Y：跨行、N：同行
+,,联行号,,dtlCnapsCode,String(30),N,
+,,明细用途,,dtlPurpose,String(200),Y,
+,,明细摘要,,dtlRemark,String(200),N,
+,,收款账户名称,,dtlRevName,String(128),Y,
